@@ -26,19 +26,11 @@
 
 ## Запуск
 ```bash
-# npm install не нужен, внешних зависимостей нет (Node 22.5+)
 node server.js
-# Windows: двойной клик по start.bat
 # http://localhost:3000
 ```
 Демо-аккаунты: `admin@skillmatch.kz` / `admin123`, студенты `aidar@demo.kz` и др. / `student123`.
 
-## Деплой (Render)
-1. Залить на GitHub.
-2. Render → New Web Service → репозиторий.
-3. Build: `npm install`, Start: `npm start`.
-4. Environment: `JWT_SECRET` = случайная строка, `NODE_VERSION` = 22 (или оставить версию по умолчанию, `engines` в package.json уже ограничивает 22.5–24).
-Примечание: на бесплатном плане файл SQLite сбрасывается при редеплое, демо-данные создаются заново автоматически.
 
 ## Демонстрация
 Войти → создать проект → указать навыки → «Подобрать команду» → показать радар компетенций.
